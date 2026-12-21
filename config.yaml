@@ -1,0 +1,20 @@
+simulation:
+  sample_rate_hz: 3200
+  duration_s: 2.0
+  shaft_rpm: 1500
+processing:
+  integration_highpass_hz: 3.0
+machine:
+  iso_class: "Class II"
+  iso_velocity_mm_s:
+    "Class II": [0.71, 1.8, 4.5]
+    "Class III": [1.12, 2.8, 7.1]
+  bearing:
+    balls: 8
+    ball_diameter_mm: 8.0
+    pitch_diameter_mm: 40.0
+    contact_angle_deg: 0.0
+  gear:
+    pinion_teeth: 24
+    gear_teeth: 72
+
